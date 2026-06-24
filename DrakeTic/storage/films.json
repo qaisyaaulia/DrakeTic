@@ -1,0 +1,32 @@
+[
+    {
+        "id": "FLM01",
+        "judul": "The Batman",
+        "genre": "Action",
+        "rating": 8.5
+    },
+    {
+        "id": "FLM02",
+        "judul": "Interstellar",
+        "genre": "Sci-Fi",
+        "rating": 8.9
+    },
+    {
+        "id": "FLM03",
+        "judul": "La La Land",
+        "genre": "Romance",
+        "rating": 8.2
+    },
+    {
+        "id": "FLM04",
+        "judul": "The Conjuring",
+        "genre": "Horror",
+        "rating": 7.5
+    },
+    {
+        "id": "FLM05",
+        "judul": "Annabele",
+        "genre": "Horror",
+        "rating": 9.7
+    }
+]
